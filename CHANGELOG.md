@@ -6,6 +6,12 @@ release, so everything lives under *Unreleased*.
 
 ## [Unreleased]
 
+### Maintenance — Julia 1.13 in the test matrix (2026-12-11)
+
+- The test-only JET bound is widened to `0.11, 0.12, 0.13` (JET 0.11 does not
+  install on Julia 1.13) and CI runs the test suite on Julia 1.12 and 1.13. The
+  suite passes unchanged on Julia 1.13.5.
+
 ### Changed (BREAKING) — the columns inside a block are chosen along the crystal axes, and the per-orbit reduction decides block by block (2026-11-16)
 
 Ported from SLCE.jl `a248d4b` (itself from SphericalTensorFC `c7b9957` for the frame).
